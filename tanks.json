@@ -9,5 +9,6 @@
     {"name": "Tank 7", "capacity": 50},
     {"name": "Tank 8", "capacity": 50},
     {"name": "Tank 9", "capacity": 50}
+    {"name": "Tank 10", "capacity": 50}
   ]
 }
