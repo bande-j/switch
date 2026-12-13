@@ -1,0 +1,13 @@
+{
+  "tanks": [
+    {"name": "Tank 1", "capacity": 23},
+    {"name": "Tank 2", "capacity": 23},
+    {"name": "Tank 3", "capacity": 23},
+    {"name": "Tank 4", "capacity": 35},
+    {"name": "Tank 5", "capacity": 31.5},
+    {"name": "Tank 6", "capacity": 23},
+    {"name": "Tank 7", "capacity": 50},
+    {"name": "Tank 8", "capacity": 50},
+    {"name": "Tank 9", "capacity": 50}
+  ]
+}
